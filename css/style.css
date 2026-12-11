@@ -1016,6 +1016,7 @@ body.invitation-opened .hero {
     font-weight: 700;
     letter-spacing: .5px;
     text-transform: uppercase;
+	transform: translateX(-20px) !important;
 }
 
 /* Event date */

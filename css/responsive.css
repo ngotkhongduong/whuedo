@@ -888,3 +888,10 @@
 	font-size: 16px;
   }
 }
+
+@media (max-width: 768px) {
+  .event-grid .event-weekday,
+  #ceremonyWeekday {
+    transform: translateX(-15px) !important;
+  }
+}
