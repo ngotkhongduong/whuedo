@@ -7,7 +7,7 @@ date: new Date(2026, 11, 26, 10, 30, 0),
 
 // Lễ tại nhà gái
 ceremony: {
-time: "16:00",
+time: "18:00",
 place: "Ngày 26 tháng 12 năm 2026",
 addressLines: [
 "Ông: Vũ Văn Ba",
