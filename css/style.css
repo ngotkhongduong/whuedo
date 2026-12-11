@@ -3023,3 +3023,6 @@ body.invitation-opened .hero .couple-names {
 	font-size: 15px;
 }
 
+.wedding-qr-item:only-child {
+  grid-column: 1 / -1 !important;
+}
