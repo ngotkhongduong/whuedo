@@ -1117,3 +1117,18 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 });
+
+
+document.addEventListener("DOMContentLoaded", function () {
+    const params = new URLSearchParams(window.location.search);
+
+    // Lấy tên khách mời từ URL
+    const guestName = params.get("guest");
+
+    // Tìm vị trí hiển thị tên khách mời
+    const guestElement = document.querySelector(".bride-guest strong");
+
+    if (guestName && guestElement) {
+        guestElement.textContent = guestName;
+    }
+});

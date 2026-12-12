@@ -884,7 +884,7 @@
     font-size: 0.85rem !important;
     line-height: 1.35 !important;
   }
-  .bride-address {
+  .bride-address, .bride-guest {
 	font-size: 16px;
   }
 }
